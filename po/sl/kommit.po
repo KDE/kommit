@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gitklient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2024-06-11 07:41+0200\n"
+"PO-Revision-Date: 2026-11-29 22:46+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -154,12 +154,12 @@ msgstr "Kommit"
 #: dolphinplugins/dolphinplugin.cpp:101
 #, kde-format
 msgid "Push/Commit to %1"
-msgstr "Potisni/Objavi na %1"
+msgstr "Porini (Push)/Potrdi (Commit) na %1"
 
 #: dolphinplugins/dolphinplugin.cpp:103
 #, kde-format
 msgid "Push/Commit to submodule %1"
-msgstr "Potisni/Objavi v podmodul %1"
+msgstr "Porini (Push)/Potrdi (Commit) v podmodul %1"
 
 #: src/apps/main.cpp:58
 #, kde-format
@@ -231,7 +231,7 @@ msgstr "Odpri..."
 #, kde-format
 msgctxt "@action"
 msgid "Clone..."
-msgstr "Klonira..."
+msgstr "Kloniraj..."
 
 #: src/gui/appwindow.cpp:175
 #, kde-format
@@ -261,7 +261,7 @@ msgstr "Potegn..."
 #, kde-format
 msgctxt "@action"
 msgid "Fetch..."
-msgstr "Dobavi..."
+msgstr "Pridobi…"
 
 #: src/gui/appwindow.cpp:198 src/libkommitwidgets/actions/tagsactions.cpp:28
 #, kde-format
@@ -273,7 +273,7 @@ msgstr "Porini..."
 #, kde-format
 msgctxt "@action"
 msgid "Merge..."
-msgstr "Zli..."
+msgstr "Zlij..."
 
 #: src/gui/appwindow.cpp:206
 #, kde-format
@@ -494,7 +494,7 @@ msgstr "Prebrskaj"
 #: src/libkommitwidgets/reports/commitsbymonth.cpp:85
 #, kde-format
 msgid "Commits"
-msgstr "Objave"
+msgstr "Potrditve (Commits)"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, lineEditFilter)
 #: src/gui/pages/commitswidget.ui:41
@@ -518,7 +518,7 @@ msgstr "Oddaljeni"
 #: src/gui/pages/remoteswidget.ui:79
 #, kde-format
 msgid "Information"
-msgstr "Podatki"
+msgstr "Informacije"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/gui/pages/remoteswidget.ui:85
@@ -630,7 +630,7 @@ msgstr "Osveži"
 #: src/gui/pages/stasheswidget.ui:14
 #, kde-format
 msgid "Stashes"
-msgstr "Zaloge"
+msgstr "Skrivališča"
 
 #. i18n: ectx: property (whatsThis), widget (PushButton, pushButtonUpdate)
 #. i18n: ectx: property (whatsThis), widget (PushButton, pushButtonCreateNew)
@@ -648,9 +648,9 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Shranite krajevne spremembe v nov vnos zaloge in jih "
 "zavijte nazaj v GLAVO/HEAD (v delovnem drevesu in v indeksu). Del je "
-"neobvezen in daje opis skupaj z založenim stanjem.</p><p><br/></p><p><a href="
-"\"https://git-scm.com/docs/git-stash#Documentation/git-stash.txt-push-p--"
-"patch-k--no-keep-index-u--include-untracked-a--all-q--quiet-m--"
+"neobvezen in daje opis skupaj s stanjem skrivališč.</p><p><br/></p><p><a "
+"href=\"https://git-scm.com/docs/git-stash#Documentation/git-stash.txt-push-"
+"p--patch-k--no-keep-index-u--include-untracked-a--all-q--quiet-m--"
 "messageltmessagegt--pathspec-from-fileltfilegt--pathspec-file-nul--"
 "ltpathspecgt82308203\"><span style=\" text-decoration: underline; color:"
 "#2980b9;\">Več informacij ...</span></a></p></body></html>"
@@ -837,8 +837,9 @@ msgid ""
 "Your local changes to the following files would be overwritten by checkout. "
 "Please commit your changes or stash them before you switch branches."
 msgstr ""
-"Krajevne spremembe v naslednjih datotekah bodo prepisane s prevzemom. Preden "
-"zamenjate veje, objavite svoje spremembe ali jih shranite."
+"Krajevne spremembe v naslednjih datotekah bodo prepisane s prevzemom "
+"(checkout). Preden zamenjate veje, potrdite svoje spremembe ali jih shranite "
+"v skrivališče."
 
 #: src/libkommit/entities/remote.cpp:217
 #, kde-format
@@ -863,12 +864,12 @@ msgstr "Krajevno je zastarelo"
 #: src/libkommit/models/branchesmodel.cpp:67
 #, kde-format
 msgid "Commit(s) behind"
-msgstr "Objava/e zadaj"
+msgstr "Potrditve zadaj"
 
 #: src/libkommit/models/branchesmodel.cpp:69
 #, kde-format
 msgid "Commit(s) ahead"
-msgstr "Objava/e naprej"
+msgstr "Potrditve naprej"
 
 #: src/libkommit/models/branchesmodel.cpp:71
 #, kde-format
@@ -1161,7 +1162,7 @@ msgstr "Novo ime"
 #, kde-format
 msgctxt "@action"
 msgid "New stash..."
-msgstr "Nova zaloga..."
+msgstr "Novo skrivališče..."
 
 #: src/libkommitwidgets/actions/stashactions.cpp:24
 #, kde-format
@@ -1178,43 +1179,43 @@ msgstr "Uveljavi..."
 #: src/libkommitwidgets/actions/stashactions.cpp:34
 #, kde-format
 msgid "Are you sure to apply the selected stash?"
-msgstr "Ali ste prepričani, da želite uveljaviti izbrano zalogo?"
+msgstr "Ali ste prepričani, da želite uveljaviti izbrano skrivališče?"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:34
 #, kde-format
 msgid "Apply stash %1"
-msgstr "Uveljavi zalogo %1"
+msgstr "Uveljavi skrivališče %1"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:36
 #, kde-format
 msgid "Unable to apply the selected stash"
-msgstr "Ni mogoče uveljaviti izbrano zalogo"
+msgstr "Ni mogoče uveljaviti izbranega skrivališča"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:42
 #, kde-format
 msgid "Are you sure to drop the selected stash?"
-msgstr "Ali ste prepričani, da želite spustiti izbrano zalogo?"
+msgstr "Ali ste prepričani, da želite opustiti izbrano skrivališče?"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:42
 #, kde-format
 msgid "Drop stash %1"
-msgstr "Spusti zalogo %1"
+msgstr "Opusti skrivališče %1"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:44
 #: src/libkommitwidgets/actions/stashactions.cpp:55
 #, kde-format
 msgid "Unable to remove the selected stash"
-msgstr "Ni mogoče odstraniti izbrane zaloge"
+msgstr "Ni mogoče odstraniti izbranega skrivališča"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:53
 #, kde-format
 msgid "Are you sure to pop the selected stash?"
-msgstr "Ali ste prepričani, da pobrati izbrano zalogo?"
+msgstr "Ali ste prepričani, da bi dvignili izbrano skrivališče?"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:53
 #, kde-format
 msgid "Pop stash %1"
-msgstr "Poberi zalogo %1"
+msgstr "Dvigni skrivališče %1"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:71
 #: src/libkommitwidgets/dialogs/changedfilesdialog.cpp:60
@@ -1226,19 +1227,19 @@ msgstr "Nimate nobenih sprememb!"
 #: src/libkommitwidgets/dialogs/changedfilesdialog.cpp:60
 #, kde-format
 msgid "Stash"
-msgstr "Zaloga"
+msgstr "Skrivališče"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:76
 #: src/libkommitwidgets/dialogs/changedfilesdialog.cpp:65
 #, kde-format
 msgid "Create new stash"
-msgstr "Ustvari novo zalogo"
+msgstr "Ustvari novo skrivališče"
 
 #: src/libkommitwidgets/actions/stashactions.cpp:76
 #: src/libkommitwidgets/dialogs/changedfilesdialog.cpp:65
 #, kde-format
 msgid "Name of stash"
-msgstr "Ime zaloge"
+msgstr "Ime skrivališča"
 
 #: src/libkommitwidgets/actions/submoduleactions.cpp:39
 #, kde-format
@@ -1338,18 +1339,18 @@ msgstr "Ponovno naloži"
 #: src/libkommitwidgets/dialogs/changedfilesdialog.ui:59
 #, kde-format
 msgid "Stash changes"
-msgstr "Spremembe zalog"
+msgstr "Spremembe skrivališča"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButtonCommitPush)
 #: src/libkommitwidgets/dialogs/changedfilesdialog.ui:66
 #, kde-format
 msgid "Commit/push"
-msgstr "Objavi/potisni"
+msgstr "Potrdi (Commit)/porini (push)"
 
 #: src/libkommitwidgets/dialogs/changedsubmodulesdialog.cpp:30
 #, kde-format
 msgid "Commit/Push submodule: %1"
-msgstr "Potisni/Objavi v podmodul %1"
+msgstr "Potrdi/porini podmodul: %1"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ChangedSubmodulesDialog)
 #: src/libkommitwidgets/dialogs/changedsubmodulesdialog.ui:14
@@ -1495,13 +1496,13 @@ msgstr "TextLabel"
 #: src/libkommitwidgets/dialogs/commitpushdialog.cpp:268
 #, kde-format
 msgid "Commit and push"
-msgstr "Objavi in potisni"
+msgstr "Potrdi in porini"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, CommitPushDialog)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:14
 #, kde-format
 msgid "Commit/Push"
-msgstr "Objavi/potisni"
+msgstr "Potrdi (Commit)/Porini (Push)"
 
 #. i18n: ectx: property (text), widget (QLabel, labelCurrentBranchName_2)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:22
@@ -1563,7 +1564,7 @@ msgstr "Vsili"
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:98
 #, kde-format
 msgid "Create a commit"
-msgstr "Ustvari objavo"
+msgstr "Ustvari potrjevanje"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, checkBoxIncludeStatus)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:107
@@ -1607,7 +1608,7 @@ msgstr ""
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:123
 #, kde-format
 msgid "Amend to previous commit"
-msgstr "Dodaj k prejšnji objavi"
+msgstr "Dodaj k prejšnjemu potrjevanju"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_2)
@@ -1789,7 +1790,7 @@ msgstr "Brez hitrega napredovanja"
 #: src/libkommitwidgets/dialogs/pulldialog.ui:146
 #, kde-format
 msgid "No commit"
-msgstr "Brez objave"
+msgstr "Brez potrditve"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxFastForwardOnly)
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxFastForward)
@@ -2426,7 +2427,7 @@ msgstr "Preišči vse veje"
 #: src/libkommitwidgets/dialogs/searchdialog.ui:55
 #, kde-format
 msgid "Search all commits"
-msgstr "Preišči vse objave"
+msgstr "Preišči vse potrditve"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxCaseSensetive)
 #: src/libkommitwidgets/dialogs/searchdialog.ui:62
@@ -2507,7 +2508,7 @@ msgstr " (vsebina spremenjena)"
 #: src/libkommitwidgets/reports/authorsreport.cpp:58
 #, kde-format
 msgid "Commits count by author"
-msgstr "Število objav po avtorju"
+msgstr "Število potrditev po avtorju"
 
 #: src/libkommitwidgets/reports/authorsreport.cpp:68
 #, kde-format
@@ -2522,7 +2523,7 @@ msgstr "Avtentikacije"
 #: src/libkommitwidgets/reports/commitsbydayhour.cpp:46
 #, kde-format
 msgid "Commits by hour of day"
-msgstr "Objave po uri dneva"
+msgstr "Potrditve po uri dneva"
 
 #: src/libkommitwidgets/reports/commitsbydayhour.cpp:56
 #, kde-format
@@ -2572,7 +2573,7 @@ msgstr "Nedelja"
 #: src/libkommitwidgets/reports/commitsbydayweek.cpp:75
 #, kde-format
 msgid "Commits by day of week"
-msgstr "Objav po dnevu v tednu"
+msgstr "Potrditev po dnevu v tednu"
 
 #: src/libkommitwidgets/reports/commitsbydayweek.cpp:85
 #, kde-format
@@ -2587,7 +2588,7 @@ msgstr "Dan v tednu"
 #: src/libkommitwidgets/reports/commitsbymonth.cpp:60
 #, kde-format
 msgid "Commits by month"
-msgstr "Objave po mesecu"
+msgstr "Potrditve po mesecih"
 
 #: src/libkommitwidgets/reports/commitsbymonth.cpp:70
 #, kde-format
@@ -2602,7 +2603,7 @@ msgstr "Mesec-leto"
 #: src/libkommitwidgets/widgets/blamecodeview.cpp:41
 #, kde-format
 msgid "Uncommited"
-msgstr "Neobjavljeno"
+msgstr "Nepotrjeno"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:88
 #, kde-format
@@ -2634,7 +2635,7 @@ msgstr "Oblika"
 #: src/libkommitwidgets/widgets/commitdetails.ui:39
 #, kde-format
 msgid "Commit is not selected"
-msgstr "Prevzem ni izbran"
+msgstr "Potrditev ni izbrana"
 
 #. i18n: ectx: property (text), widget (QLabel, labelAuthorText)
 #: src/libkommitwidgets/widgets/commitdetails.ui:99
@@ -2646,7 +2647,7 @@ msgstr "Avtor:"
 #: src/libkommitwidgets/widgets/commitdetails.ui:111
 #, kde-format
 msgid "Committer:"
-msgstr "Objavitelj:"
+msgstr "Potrditelj:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelParentsText)
 #: src/libkommitwidgets/widgets/commitdetails.ui:130
