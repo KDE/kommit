@@ -199,7 +199,7 @@ msgstr "没有选择仓库"
 #, kde-format
 msgctxt "@info:status"
 msgid "Loading %1…"
-msgstr ""
+msgstr "正在加载 %1"
 
 #: src/gui/appwindow.cpp:201
 #, kde-format
@@ -2575,7 +2575,7 @@ msgstr "git 进程已崩溃"
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:156
 #, kde-format
 msgid "git refused, and said nothing about why"
-msgstr ""
+msgstr "git 拒绝了，但没有说明原因"
 
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:157
 #, kde-format
@@ -2938,7 +2938,7 @@ msgstr ""
 #: src/libkommitwidgets/widgets/commitdetails.cpp:99
 #, kde-format
 msgid "Not signed"
-msgstr ""
+msgstr "未签署"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:105
 #: src/libkommitwidgets/widgets/commitdetails.cpp:114
@@ -2946,39 +2946,39 @@ msgstr ""
 #, kde-format
 msgctxt "@info commit signature"
 msgid "<span style='color:orange;font-weight:bold'>%1</span>"
-msgstr ""
+msgstr "<span style='color:orange;font-weight:bold'>%1</span>"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:107
 #, kde-format
 msgctxt "@info commit signature"
 msgid "<span style='color:green;font-weight:bold'>%1</span>"
-msgstr ""
+msgstr "<span style='color:green;font-weight:bold'>%1</span>"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:119
 #, kde-format
 msgctxt "@info commit signature"
 msgid "<span style='color:red;font-weight:bold'>%1</span>"
-msgstr ""
+msgstr "<span style='color:red;font-weight:bold'>%1</span>"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:131
 #, kde-format
 msgid " by %1"
-msgstr ""
+msgstr " 按 %1"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:133
 #, kde-format
 msgid " by %1 <%2>"
-msgstr ""
+msgstr " 按 %1 <%2>"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:136
 #, kde-format
 msgid " (Key: %1)"
-msgstr ""
+msgstr " (键: %1)"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:138
 #, kde-format
 msgid " (Fingerprint: %1)"
-msgstr ""
+msgstr "(指纹：%1)"
 
 #: src/libkommitwidgets/widgets/commitdetails.cpp:159
 #: src/libkommitwidgets/widgets/graphpainter.cpp:202
@@ -3060,7 +3060,7 @@ msgstr ""
 #: src/libkommitwidgets/widgets/commitdetails.ui:185
 #, kde-format
 msgid "Signature:"
-msgstr ""
+msgstr "签名："
 
 #. i18n: ectx: property (text), widget (QLabel, labelChangedFiles)
 #: src/libkommitwidgets/widgets/commitdetails.ui:261
