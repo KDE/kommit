@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kommit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 01:07+0000\n"
+"POT-Creation-Date: 2026-12-06 01:11+0000\n"
 "PO-Revision-Date: 2025-01-26 18:49+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -100,7 +100,7 @@ msgstr "Comparar"
 msgid "Ignore file"
 msgstr "Ignorar o ficheiro"
 
-#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:394
+#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "History"
 msgstr "Historial"
@@ -190,155 +190,155 @@ msgstr "Laurent Montel"
 msgid "Bug fixing"
 msgstr "Corrección de fallos"
 
-#: src/gui/appwindow.cpp:113 src/gui/appwindow.cpp:209
+#: src/gui/appwindow.cpp:115 src/gui/appwindow.cpp:226
 #, kde-format
 msgid "No repo selected"
 msgstr "Non seleccionou ningún repositorio."
 
-#: src/gui/appwindow.cpp:161
+#: src/gui/appwindow.cpp:163
 #, kde-format
 msgctxt "@info:status"
 msgid "Loading %1…"
 msgstr ""
 
-#: src/gui/appwindow.cpp:201
+#: src/gui/appwindow.cpp:218
 #, kde-format
 msgid "Current branch: %1"
 msgstr "Rama actual: %1"
 
-#: src/gui/appwindow.cpp:203
+#: src/gui/appwindow.cpp:220
 #, kde-format
 msgid " (merging)"
 msgstr " (fusionando)"
 
-#: src/gui/appwindow.cpp:205
+#: src/gui/appwindow.cpp:222
 #, kde-format
 msgid " (rebasing)"
 msgstr " (rebasear)"
 
-#: src/gui/appwindow.cpp:240
+#: src/gui/appwindow.cpp:257
 #: src/libkommitwidgets/actions/submoduleactions.cpp:28
 #, kde-format
 msgctxt "@action"
 msgid "Init…"
 msgstr "Preparar…"
 
-#: src/gui/appwindow.cpp:243
+#: src/gui/appwindow.cpp:260
 #, kde-format
 msgctxt "@action"
 msgid "Open…"
 msgstr "Abrir…"
 
-#: src/gui/appwindow.cpp:248
+#: src/gui/appwindow.cpp:265
 #, kde-format
 msgctxt "@action"
 msgid "Clone…"
 msgstr "Clonar…"
 
-#: src/gui/appwindow.cpp:251
+#: src/gui/appwindow.cpp:268
 #, kde-format
 msgctxt "@action"
 msgid "Changed files…"
 msgstr "Ficheiros cambiados…"
 
-#: src/gui/appwindow.cpp:257
+#: src/gui/appwindow.cpp:274
 #, kde-format
 msgctxt "@action"
 msgid "Recent repos"
 msgstr "Repositorios recentes"
 
-#: src/gui/appwindow.cpp:263
+#: src/gui/appwindow.cpp:280
 #, kde-format
 msgctxt "@action"
 msgid "Cleanup…"
 msgstr "Limpar…"
 
-#: src/gui/appwindow.cpp:266
+#: src/gui/appwindow.cpp:283
 #, kde-format
 msgctxt "@action"
 msgid "Pull…"
 msgstr "Pular…"
 
-#: src/gui/appwindow.cpp:270 src/libkommitwidgets/actions/branchactions.cpp:33
+#: src/gui/appwindow.cpp:287 src/libkommitwidgets/actions/branchactions.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Fetch…"
 msgstr "Obter…"
 
-#: src/gui/appwindow.cpp:274 src/libkommitwidgets/actions/tagsactions.cpp:29
+#: src/gui/appwindow.cpp:291 src/libkommitwidgets/actions/tagsactions.cpp:29
 #, kde-format
 msgctxt "@action"
 msgid "Push…"
 msgstr "Puxar…"
 
-#: src/gui/appwindow.cpp:278 src/libkommitwidgets/actions/branchactions.cpp:36
+#: src/gui/appwindow.cpp:295 src/libkommitwidgets/actions/branchactions.cpp:36
 #, kde-format
 msgctxt "@action"
 msgid "Merge…"
 msgstr "Fusionar…"
 
-#: src/gui/appwindow.cpp:282
+#: src/gui/appwindow.cpp:299
 #, kde-format
 msgctxt "@action"
 msgid "Diff branches…"
 msgstr "Comparar as ramas…"
 
-#: src/gui/appwindow.cpp:285 src/libkommitwidgets/actions/fileactions.cpp:46
+#: src/gui/appwindow.cpp:302 src/libkommitwidgets/actions/fileactions.cpp:46
 #, kde-format
 msgctxt "@action"
 msgid "Search…"
 msgstr "Buscar…"
 
-#: src/gui/appwindow.cpp:288
+#: src/gui/appwindow.cpp:305
 #, kde-format
 msgctxt "@action"
 msgid "Repo settings…"
 msgstr "Configuración do repositorio…"
 
-#: src/gui/appwindow.cpp:291
+#: src/gui/appwindow.cpp:308
 #, kde-format
 msgctxt "@action"
 msgid "Switch/Checkout…"
 msgstr "Cambiar/cargar…"
 
-#: src/gui/appwindow.cpp:294
+#: src/gui/appwindow.cpp:311
 #, kde-format
 msgctxt "@action"
 msgid "Diff tree…"
 msgstr "Comparar a árbore…"
 
-#: src/gui/appwindow.cpp:297
+#: src/gui/appwindow.cpp:314
 #, kde-format
 msgctxt "@action"
 msgid "Change logs…"
 msgstr "Rexistros de cambios…"
 
-#: src/gui/appwindow.cpp:359
+#: src/gui/appwindow.cpp:376
 #, kde-format
 msgid "Clear"
 msgstr "Baleirar"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Unable to create path: %1"
 msgstr "Non é posíbel crear a ruta: %1"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Init repo"
 msgstr "Preparar un repositorio"
 
-#: src/gui/appwindow.cpp:394
+#: src/gui/appwindow.cpp:411
 #, kde-format
 msgid "Open repository"
 msgstr "Abrir un repositorio"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Cannot switch branch while merging"
 msgstr "Non é posíbel cambiar de rama durante unha fusión."
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Switch branch"
 msgstr "Cambiar de rama"
@@ -415,38 +415,38 @@ msgstr ""
 msgid "Change logs"
 msgstr "Rexistros de cambios"
 
-#: src/gui/commandargsparser.cpp:79
+#: src/gui/commandargsparser.cpp:81
 #, kde-format
 msgid "The path is not git repo: %1"
 msgstr "A ruta non corresponde a un repositorio de Git: %1"
 
-#: src/gui/commandargsparser.cpp:220
+#: src/gui/commandargsparser.cpp:222
 #, kde-format
 msgid "The repo inited successfully"
 msgstr "Preparouse o repositorio."
 
-#: src/gui/commandargsparser.cpp:394
+#: src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "Cannot find the file"
 msgstr "Non é posíbel atopar o ficheiro."
 
-#: src/gui/commandargsparser.cpp:541
+#: src/gui/commandargsparser.cpp:543
 #, kde-format
 msgid "File(s) added to git successfully"
 msgstr "Os ficheiros engadíronse a Git."
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgid "Would you like to leave file(s) on disk?"
 msgstr "Quere deixar os ficheiros no disco?"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove from index"
 msgstr "Retirar do índice"
 
-#: src/gui/commandargsparser.cpp:554
+#: src/gui/commandargsparser.cpp:556
 #, kde-format
 msgid "File(s) removed from git successfully"
 msgstr "Os ficheiros retiráronse de Git."
@@ -1101,22 +1101,22 @@ msgstr ""
 "A carga sobrescribiría os cambios locais dos seguintes ficheiros. Remita os "
 "cambios ou apárteos antes de cambiar de rama."
 
-#: src/libkommit/entities/remote.cpp:164
+#: src/libkommit/entities/remote.cpp:169
 #, kde-format
 msgid "Unknown"
 msgstr "Descoñecido"
 
-#: src/libkommit/entities/remote.cpp:166
+#: src/libkommit/entities/remote.cpp:171
 #, kde-format
 msgid "Up to date"
 msgstr "Ao día"
 
-#: src/libkommit/entities/remote.cpp:168
+#: src/libkommit/entities/remote.cpp:173
 #, kde-format
 msgid "Fast forwardable"
 msgstr "Permite avanzar"
 
-#: src/libkommit/entities/remote.cpp:170
+#: src/libkommit/entities/remote.cpp:175
 #, kde-format
 msgid "Local out of date"
 msgstr "Local obsoleta"
@@ -1926,7 +1926,7 @@ msgstr "Credenciais:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:35
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:109
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:134
 #, kde-format
 msgid "Username:"
 msgstr "Nome de persoa usuaria:"
@@ -2636,35 +2636,35 @@ msgstr ""
 "decoration: underline; color:#007af4;\">Máis información…</span></a></p></"
 "body></html>"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:66
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:87
 #, kde-format
 msgid "View"
 msgstr "Ver"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:147
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished"
 msgstr "Rematou o proceso"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:154
-#, kde-format
-msgid "The git process crashed"
-msgstr "O proceso de Git quebrou."
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:156
-#, kde-format
-msgid "git refused, and said nothing about why"
-msgstr ""
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:157
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished with error"
 msgstr "O proceso rematou cun erro"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:160
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:170
 #, kde-format
 msgid "%1: (Elapsed time: %2)"
 msgstr "%1: (tempo transcorrido: %2)"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:178
+#, kde-format
+msgid "The git process crashed"
+msgstr "O proceso de Git quebrou."
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
+#, kde-format
+msgid "git exited with code %1 and gave no reason"
+msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14

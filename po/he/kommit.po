@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kommit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 01:07+0000\n"
+"POT-Creation-Date: 2026-12-06 01:11+0000\n"
 "PO-Revision-Date: 2026-11-07 19:39+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -101,7 +101,7 @@ msgstr "הבדלים"
 msgid "Ignore file"
 msgstr "התעלמות מקובץ"
 
-#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:394
+#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "History"
 msgstr "היסטוריה"
@@ -191,155 +191,155 @@ msgstr "לורנט מונטל"
 msgid "Bug fixing"
 msgstr "תיקון תקלות"
 
-#: src/gui/appwindow.cpp:113 src/gui/appwindow.cpp:209
+#: src/gui/appwindow.cpp:115 src/gui/appwindow.cpp:226
 #, kde-format
 msgid "No repo selected"
 msgstr "לא נבחר מאגר"
 
-#: src/gui/appwindow.cpp:161
+#: src/gui/appwindow.cpp:163
 #, kde-format
 msgctxt "@info:status"
 msgid "Loading %1…"
 msgstr "%1  בטעינה…"
 
-#: src/gui/appwindow.cpp:201
+#: src/gui/appwindow.cpp:218
 #, kde-format
 msgid "Current branch: %1"
 msgstr "ענף נוכחי: %1"
 
-#: src/gui/appwindow.cpp:203
+#: src/gui/appwindow.cpp:220
 #, kde-format
 msgid " (merging)"
 msgstr " (מיזוג)"
 
-#: src/gui/appwindow.cpp:205
+#: src/gui/appwindow.cpp:222
 #, kde-format
 msgid " (rebasing)"
 msgstr " (ביסוס מחדש)"
 
-#: src/gui/appwindow.cpp:240
+#: src/gui/appwindow.cpp:257
 #: src/libkommitwidgets/actions/submoduleactions.cpp:28
 #, kde-format
 msgctxt "@action"
 msgid "Init…"
 msgstr "אתחול…"
 
-#: src/gui/appwindow.cpp:243
+#: src/gui/appwindow.cpp:260
 #, kde-format
 msgctxt "@action"
 msgid "Open…"
 msgstr "פתיחה…"
 
-#: src/gui/appwindow.cpp:248
+#: src/gui/appwindow.cpp:265
 #, kde-format
 msgctxt "@action"
 msgid "Clone…"
 msgstr "שכפול…"
 
-#: src/gui/appwindow.cpp:251
+#: src/gui/appwindow.cpp:268
 #, kde-format
 msgctxt "@action"
 msgid "Changed files…"
 msgstr "קבצים שהשתנו…"
 
-#: src/gui/appwindow.cpp:257
+#: src/gui/appwindow.cpp:274
 #, kde-format
 msgctxt "@action"
 msgid "Recent repos"
 msgstr "מאגרים אחרונים"
 
-#: src/gui/appwindow.cpp:263
+#: src/gui/appwindow.cpp:280
 #, kde-format
 msgctxt "@action"
 msgid "Cleanup…"
 msgstr "ניקוי…"
 
-#: src/gui/appwindow.cpp:266
+#: src/gui/appwindow.cpp:283
 #, kde-format
 msgctxt "@action"
 msgid "Pull…"
 msgstr "משיכה…"
 
-#: src/gui/appwindow.cpp:270 src/libkommitwidgets/actions/branchactions.cpp:33
+#: src/gui/appwindow.cpp:287 src/libkommitwidgets/actions/branchactions.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Fetch…"
 msgstr "אחזור…"
 
-#: src/gui/appwindow.cpp:274 src/libkommitwidgets/actions/tagsactions.cpp:29
+#: src/gui/appwindow.cpp:291 src/libkommitwidgets/actions/tagsactions.cpp:29
 #, kde-format
 msgctxt "@action"
 msgid "Push…"
 msgstr "דחיפה…"
 
-#: src/gui/appwindow.cpp:278 src/libkommitwidgets/actions/branchactions.cpp:36
+#: src/gui/appwindow.cpp:295 src/libkommitwidgets/actions/branchactions.cpp:36
 #, kde-format
 msgctxt "@action"
 msgid "Merge…"
 msgstr "מיזוג…"
 
-#: src/gui/appwindow.cpp:282
+#: src/gui/appwindow.cpp:299
 #, kde-format
 msgctxt "@action"
 msgid "Diff branches…"
 msgstr "הבדל בין ענפים…"
 
-#: src/gui/appwindow.cpp:285 src/libkommitwidgets/actions/fileactions.cpp:46
+#: src/gui/appwindow.cpp:302 src/libkommitwidgets/actions/fileactions.cpp:46
 #, kde-format
 msgctxt "@action"
 msgid "Search…"
 msgstr "חיפוש…"
 
-#: src/gui/appwindow.cpp:288
+#: src/gui/appwindow.cpp:305
 #, kde-format
 msgctxt "@action"
 msgid "Repo settings…"
 msgstr "הגדרות מאגר…"
 
-#: src/gui/appwindow.cpp:291
+#: src/gui/appwindow.cpp:308
 #, kde-format
 msgctxt "@action"
 msgid "Switch/Checkout…"
 msgstr "החלפה/שליפה…"
 
-#: src/gui/appwindow.cpp:294
+#: src/gui/appwindow.cpp:311
 #, kde-format
 msgctxt "@action"
 msgid "Diff tree…"
 msgstr "עץ הבדלים…"
 
-#: src/gui/appwindow.cpp:297
+#: src/gui/appwindow.cpp:314
 #, kde-format
 msgctxt "@action"
 msgid "Change logs…"
 msgstr "יומני שינויים…"
 
-#: src/gui/appwindow.cpp:359
+#: src/gui/appwindow.cpp:376
 #, kde-format
 msgid "Clear"
 msgstr "פינוי"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Unable to create path: %1"
 msgstr "לא ניתן ליצור נתיב: %1"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Init repo"
 msgstr "אתחול מאגר"
 
-#: src/gui/appwindow.cpp:394
+#: src/gui/appwindow.cpp:411
 #, kde-format
 msgid "Open repository"
 msgstr "פתיחת מאגר"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Cannot switch branch while merging"
 msgstr "לא ניתן לעבור ענף תוך כדי מיזוג"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Switch branch"
 msgstr "החלפת ענף"
@@ -415,38 +415,38 @@ msgstr "תוקן ה־API של מציג הקבצים"
 msgid "Change logs"
 msgstr "יומני שינויים"
 
-#: src/gui/commandargsparser.cpp:79
+#: src/gui/commandargsparser.cpp:81
 #, kde-format
 msgid "The path is not git repo: %1"
 msgstr "הנתיב אינו מאגר git:‏ %1"
 
-#: src/gui/commandargsparser.cpp:220
+#: src/gui/commandargsparser.cpp:222
 #, kde-format
 msgid "The repo inited successfully"
 msgstr "המאגר אותחל בהצלחה"
 
-#: src/gui/commandargsparser.cpp:394
+#: src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "Cannot find the file"
 msgstr "לא ניתן למצוא את הקובץ"
 
-#: src/gui/commandargsparser.cpp:541
+#: src/gui/commandargsparser.cpp:543
 #, kde-format
 msgid "File(s) added to git successfully"
 msgstr "הקבצים נוספו ל־git בהצלחה"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgid "Would you like to leave file(s) on disk?"
 msgstr "להשאיר את הקבצים בכונן?"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove from index"
 msgstr "הסרה מהמפתח"
 
-#: src/gui/commandargsparser.cpp:554
+#: src/gui/commandargsparser.cpp:556
 #, kde-format
 msgid "File(s) removed from git successfully"
 msgstr "הקבצים הוסרו מ־git בהצלחה"
@@ -1103,22 +1103,22 @@ msgstr ""
 "השינויים המקומיים שערכת בקבצים הבאים יידרסו על ידי השליפה. נא לקבע את "
 "השינויים שלך או להטמין אותם לפני מעבר בין ענפים."
 
-#: src/libkommit/entities/remote.cpp:164
+#: src/libkommit/entities/remote.cpp:169
 #, kde-format
 msgid "Unknown"
 msgstr "לא ידוע"
 
-#: src/libkommit/entities/remote.cpp:166
+#: src/libkommit/entities/remote.cpp:171
 #, kde-format
 msgid "Up to date"
 msgstr "עדכני"
 
-#: src/libkommit/entities/remote.cpp:168
+#: src/libkommit/entities/remote.cpp:173
 #, kde-format
 msgid "Fast forwardable"
 msgstr "אפשר להריץ קדימה"
 
-#: src/libkommit/entities/remote.cpp:170
+#: src/libkommit/entities/remote.cpp:175
 #, kde-format
 msgid "Local out of date"
 msgstr "המקומי לא עדכני"
@@ -1924,7 +1924,7 @@ msgstr "פרטי גישה:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:35
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:109
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:134
 #, kde-format
 msgid "Username:"
 msgstr "שם משתמש:"
@@ -2614,35 +2614,35 @@ msgstr ""
 "corefileMode\"><span style=\" text-decoration: underline; color:#007af4;"
 "\">פרטים נוספים…</span></a></p></body></html>"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:66
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:87
 #, kde-format
 msgid "View"
 msgstr "תצוגה"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:147
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished"
 msgstr "התהליך הסתיים"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:154
-#, kde-format
-msgid "The git process crashed"
-msgstr "תהליך ה־git קרס"
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:156
-#, kde-format
-msgid "git refused, and said nothing about why"
-msgstr "git סורב, ולא אמר למה"
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:157
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished with error"
 msgstr "התהליך הסתיים עם שגיאה"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:160
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:170
 #, kde-format
 msgid "%1: (Elapsed time: %2)"
 msgstr "%1: (זמן שעבר: %2)"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:178
+#, kde-format
+msgid "The git process crashed"
+msgstr "תהליך ה־git קרס"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
+#, kde-format
+msgid "git exited with code %1 and gave no reason"
+msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14
@@ -3278,6 +3278,9 @@ msgstr "סתירות: <span style='font-weight:bold; color:red;'>%1</span>"
 #, kde-format
 msgid "<span style='color:green;'>All conflicts resolved</span>"
 msgstr "<span style='color:green;'>כל הסתירות נפתרו</span>"
+
+#~ msgid "git refused, and said nothing about why"
+#~ msgstr "git סורב, ולא אמר למה"
 
 #~ msgctxt "@title:window"
 #~ msgid "Closing preview"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kommit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 01:07+0000\n"
+"POT-Creation-Date: 2026-12-06 01:11+0000\n"
 "PO-Revision-Date: 2026-09-29 00:51+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -100,7 +100,7 @@ msgstr "차이점"
 msgid "Ignore file"
 msgstr "파일 무시"
 
-#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:394
+#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "History"
 msgstr "과거 기록"
@@ -190,155 +190,155 @@ msgstr "Laurent Montel"
 msgid "Bug fixing"
 msgstr "버그 수정"
 
-#: src/gui/appwindow.cpp:113 src/gui/appwindow.cpp:209
+#: src/gui/appwindow.cpp:115 src/gui/appwindow.cpp:226
 #, kde-format
 msgid "No repo selected"
 msgstr "선택한 저장소 없음"
 
-#: src/gui/appwindow.cpp:161
+#: src/gui/appwindow.cpp:163
 #, kde-format
 msgctxt "@info:status"
 msgid "Loading %1…"
 msgstr "%1 불러오는 중…"
 
-#: src/gui/appwindow.cpp:201
+#: src/gui/appwindow.cpp:218
 #, kde-format
 msgid "Current branch: %1"
 msgstr "현재 브랜치: %1"
 
-#: src/gui/appwindow.cpp:203
+#: src/gui/appwindow.cpp:220
 #, kde-format
 msgid " (merging)"
 msgstr " (병합 중)"
 
-#: src/gui/appwindow.cpp:205
+#: src/gui/appwindow.cpp:222
 #, kde-format
 msgid " (rebasing)"
 msgstr " (리베이스 중)"
 
-#: src/gui/appwindow.cpp:240
+#: src/gui/appwindow.cpp:257
 #: src/libkommitwidgets/actions/submoduleactions.cpp:28
 #, kde-format
 msgctxt "@action"
 msgid "Init…"
 msgstr "초기화…"
 
-#: src/gui/appwindow.cpp:243
+#: src/gui/appwindow.cpp:260
 #, kde-format
 msgctxt "@action"
 msgid "Open…"
 msgstr "열기…"
 
-#: src/gui/appwindow.cpp:248
+#: src/gui/appwindow.cpp:265
 #, kde-format
 msgctxt "@action"
 msgid "Clone…"
 msgstr "복제…"
 
-#: src/gui/appwindow.cpp:251
+#: src/gui/appwindow.cpp:268
 #, kde-format
 msgctxt "@action"
 msgid "Changed files…"
 msgstr "변경된 파일…"
 
-#: src/gui/appwindow.cpp:257
+#: src/gui/appwindow.cpp:274
 #, kde-format
 msgctxt "@action"
 msgid "Recent repos"
 msgstr "최근 저장소"
 
-#: src/gui/appwindow.cpp:263
+#: src/gui/appwindow.cpp:280
 #, kde-format
 msgctxt "@action"
 msgid "Cleanup…"
 msgstr "정리…"
 
-#: src/gui/appwindow.cpp:266
+#: src/gui/appwindow.cpp:283
 #, kde-format
 msgctxt "@action"
 msgid "Pull…"
 msgstr "풀…"
 
-#: src/gui/appwindow.cpp:270 src/libkommitwidgets/actions/branchactions.cpp:33
+#: src/gui/appwindow.cpp:287 src/libkommitwidgets/actions/branchactions.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Fetch…"
 msgstr "가져오기…"
 
-#: src/gui/appwindow.cpp:274 src/libkommitwidgets/actions/tagsactions.cpp:29
+#: src/gui/appwindow.cpp:291 src/libkommitwidgets/actions/tagsactions.cpp:29
 #, kde-format
 msgctxt "@action"
 msgid "Push…"
 msgstr "푸시…"
 
-#: src/gui/appwindow.cpp:278 src/libkommitwidgets/actions/branchactions.cpp:36
+#: src/gui/appwindow.cpp:295 src/libkommitwidgets/actions/branchactions.cpp:36
 #, kde-format
 msgctxt "@action"
 msgid "Merge…"
 msgstr "병합…"
 
-#: src/gui/appwindow.cpp:282
+#: src/gui/appwindow.cpp:299
 #, kde-format
 msgctxt "@action"
 msgid "Diff branches…"
 msgstr "브랜치간 차이점 보기…"
 
-#: src/gui/appwindow.cpp:285 src/libkommitwidgets/actions/fileactions.cpp:46
+#: src/gui/appwindow.cpp:302 src/libkommitwidgets/actions/fileactions.cpp:46
 #, kde-format
 msgctxt "@action"
 msgid "Search…"
 msgstr "검색…"
 
-#: src/gui/appwindow.cpp:288
+#: src/gui/appwindow.cpp:305
 #, kde-format
 msgctxt "@action"
 msgid "Repo settings…"
 msgstr "저장소 설정…"
 
-#: src/gui/appwindow.cpp:291
+#: src/gui/appwindow.cpp:308
 #, kde-format
 msgctxt "@action"
 msgid "Switch/Checkout…"
 msgstr "전환/체크아웃…"
 
-#: src/gui/appwindow.cpp:294
+#: src/gui/appwindow.cpp:311
 #, kde-format
 msgctxt "@action"
 msgid "Diff tree…"
 msgstr "트리 차이점 보기…"
 
-#: src/gui/appwindow.cpp:297
+#: src/gui/appwindow.cpp:314
 #, kde-format
 msgctxt "@action"
 msgid "Change logs…"
 msgstr "변경 기록…"
 
-#: src/gui/appwindow.cpp:359
+#: src/gui/appwindow.cpp:376
 #, kde-format
 msgid "Clear"
 msgstr "지우기"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Unable to create path: %1"
 msgstr "경로를 만들 수 없음: %1"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Init repo"
 msgstr "저장소 초기화"
 
-#: src/gui/appwindow.cpp:394
+#: src/gui/appwindow.cpp:411
 #, kde-format
 msgid "Open repository"
 msgstr "저장소 열기"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Cannot switch branch while merging"
 msgstr "병합 중에는 브랜치를 전환할 수 없음"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Switch branch"
 msgstr "브랜치 전환"
@@ -414,38 +414,38 @@ msgstr "파일 뷰어 API 수리"
 msgid "Change logs"
 msgstr "변경 기록"
 
-#: src/gui/commandargsparser.cpp:79
+#: src/gui/commandargsparser.cpp:81
 #, kde-format
 msgid "The path is not git repo: %1"
 msgstr "경로가 Git 저장소가 아님: %1"
 
-#: src/gui/commandargsparser.cpp:220
+#: src/gui/commandargsparser.cpp:222
 #, kde-format
 msgid "The repo inited successfully"
 msgstr "저장소가 초기화됨"
 
-#: src/gui/commandargsparser.cpp:394
+#: src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "Cannot find the file"
 msgstr "파일을 찾을 수 없음"
 
-#: src/gui/commandargsparser.cpp:541
+#: src/gui/commandargsparser.cpp:543
 #, kde-format
 msgid "File(s) added to git successfully"
 msgstr "Git에 파일을 추가함"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgid "Would you like to leave file(s) on disk?"
 msgstr "디스크에 파일을 유지하시겠습니까?"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove from index"
 msgstr "색인에서 삭제"
 
-#: src/gui/commandargsparser.cpp:554
+#: src/gui/commandargsparser.cpp:556
 #, kde-format
 msgid "File(s) removed from git successfully"
 msgstr "Git에서 파일을 삭제함"
@@ -1095,22 +1095,22 @@ msgstr ""
 "체크아웃 시 다음 파일의 로컬 변경 사항을 덮어씁니다. 브랜치를 전환하기 전에 "
 "변경 사항을 커밋하거나 스태시하십시오."
 
-#: src/libkommit/entities/remote.cpp:164
+#: src/libkommit/entities/remote.cpp:169
 #, kde-format
 msgid "Unknown"
 msgstr "알 수 없음"
 
-#: src/libkommit/entities/remote.cpp:166
+#: src/libkommit/entities/remote.cpp:171
 #, kde-format
 msgid "Up to date"
 msgstr "최신 상태"
 
-#: src/libkommit/entities/remote.cpp:168
+#: src/libkommit/entities/remote.cpp:173
 #, kde-format
 msgid "Fast forwardable"
 msgstr "정방향 진행 가능"
 
-#: src/libkommit/entities/remote.cpp:170
+#: src/libkommit/entities/remote.cpp:175
 #, kde-format
 msgid "Local out of date"
 msgstr "로컬이 오래됨"
@@ -1916,7 +1916,7 @@ msgstr "자격 증명:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:35
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:109
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:134
 #, kde-format
 msgid "Username:"
 msgstr "사용자 이름:"
@@ -2606,35 +2606,35 @@ msgstr ""
 "decoration: underline; color:#007af4;\">자세한 정보...</span></a></p></"
 "body></html>"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:66
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:87
 #, kde-format
 msgid "View"
 msgstr "보기"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:147
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished"
 msgstr "프로세스 완료됨"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:154
-#, kde-format
-msgid "The git process crashed"
-msgstr "git 프로세스가 충돌함"
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:156
-#, kde-format
-msgid "git refused, and said nothing about why"
-msgstr ""
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:157
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished with error"
 msgstr "프로세스가 종료 오류를 반환함"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:160
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:170
 #, kde-format
 msgid "%1: (Elapsed time: %2)"
 msgstr "%1: (경과 시간: %2)"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:178
+#, kde-format
+msgid "The git process crashed"
+msgstr "git 프로세스가 충돌함"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
+#, kde-format
+msgid "git exited with code %1 and gave no reason"
+msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14

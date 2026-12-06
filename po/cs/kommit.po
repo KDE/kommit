@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gitklient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 01:07+0000\n"
+"POT-Creation-Date: 2026-12-06 01:11+0000\n"
 "PO-Revision-Date: 2026-11-10 16:49+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -101,7 +101,7 @@ msgstr "Rozdíl"
 msgid "Ignore file"
 msgstr "Ignorovat soubor"
 
-#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:394
+#: dolphinplugins/actions.h:24 src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "History"
 msgstr "Historie"
@@ -191,155 +191,155 @@ msgstr "Laurent Montel"
 msgid "Bug fixing"
 msgstr "Opravy chyb"
 
-#: src/gui/appwindow.cpp:113 src/gui/appwindow.cpp:209
+#: src/gui/appwindow.cpp:115 src/gui/appwindow.cpp:226
 #, kde-format
 msgid "No repo selected"
 msgstr "Není vybrán žádný repozitář"
 
-#: src/gui/appwindow.cpp:161
+#: src/gui/appwindow.cpp:163
 #, kde-format
 msgctxt "@info:status"
 msgid "Loading %1…"
 msgstr "Načítání %1…"
 
-#: src/gui/appwindow.cpp:201
+#: src/gui/appwindow.cpp:218
 #, kde-format
 msgid "Current branch: %1"
 msgstr "Současná větev: %1"
 
-#: src/gui/appwindow.cpp:203
+#: src/gui/appwindow.cpp:220
 #, kde-format
 msgid " (merging)"
 msgstr " (slučování)"
 
-#: src/gui/appwindow.cpp:205
+#: src/gui/appwindow.cpp:222
 #, kde-format
 msgid " (rebasing)"
 msgstr " (začleňování)"
 
-#: src/gui/appwindow.cpp:240
+#: src/gui/appwindow.cpp:257
 #: src/libkommitwidgets/actions/submoduleactions.cpp:28
 #, kde-format
 msgctxt "@action"
 msgid "Init…"
 msgstr "Inicializovat…"
 
-#: src/gui/appwindow.cpp:243
+#: src/gui/appwindow.cpp:260
 #, kde-format
 msgctxt "@action"
 msgid "Open…"
 msgstr "Otevřít…"
 
-#: src/gui/appwindow.cpp:248
+#: src/gui/appwindow.cpp:265
 #, kde-format
 msgctxt "@action"
 msgid "Clone…"
 msgstr "Clone…"
 
-#: src/gui/appwindow.cpp:251
+#: src/gui/appwindow.cpp:268
 #, kde-format
 msgctxt "@action"
 msgid "Changed files…"
 msgstr "Změněné soubory…"
 
-#: src/gui/appwindow.cpp:257
+#: src/gui/appwindow.cpp:274
 #, kde-format
 msgctxt "@action"
 msgid "Recent repos"
 msgstr "Nedávné repozitáře"
 
-#: src/gui/appwindow.cpp:263
+#: src/gui/appwindow.cpp:280
 #, kde-format
 msgctxt "@action"
 msgid "Cleanup…"
 msgstr "Vyčistit…"
 
-#: src/gui/appwindow.cpp:266
+#: src/gui/appwindow.cpp:283
 #, kde-format
 msgctxt "@action"
 msgid "Pull…"
 msgstr "Načíst…"
 
-#: src/gui/appwindow.cpp:270 src/libkommitwidgets/actions/branchactions.cpp:33
+#: src/gui/appwindow.cpp:287 src/libkommitwidgets/actions/branchactions.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Fetch…"
 msgstr "Stáhnout…"
 
-#: src/gui/appwindow.cpp:274 src/libkommitwidgets/actions/tagsactions.cpp:29
+#: src/gui/appwindow.cpp:291 src/libkommitwidgets/actions/tagsactions.cpp:29
 #, kde-format
 msgctxt "@action"
 msgid "Push…"
 msgstr "Odeslat…"
 
-#: src/gui/appwindow.cpp:278 src/libkommitwidgets/actions/branchactions.cpp:36
+#: src/gui/appwindow.cpp:295 src/libkommitwidgets/actions/branchactions.cpp:36
 #, kde-format
 msgctxt "@action"
 msgid "Merge…"
 msgstr "Sloučit…"
 
-#: src/gui/appwindow.cpp:282
+#: src/gui/appwindow.cpp:299
 #, kde-format
 msgctxt "@action"
 msgid "Diff branches…"
 msgstr "Rozdíly mezi větvemi…"
 
-#: src/gui/appwindow.cpp:285 src/libkommitwidgets/actions/fileactions.cpp:46
+#: src/gui/appwindow.cpp:302 src/libkommitwidgets/actions/fileactions.cpp:46
 #, kde-format
 msgctxt "@action"
 msgid "Search…"
 msgstr "Hledat…"
 
-#: src/gui/appwindow.cpp:288
+#: src/gui/appwindow.cpp:305
 #, kde-format
 msgctxt "@action"
 msgid "Repo settings…"
 msgstr "Nastavení repozitáře…"
 
-#: src/gui/appwindow.cpp:291
+#: src/gui/appwindow.cpp:308
 #, kde-format
 msgctxt "@action"
 msgid "Switch/Checkout…"
 msgstr "Přepnout/Načíst…"
 
-#: src/gui/appwindow.cpp:294
+#: src/gui/appwindow.cpp:311
 #, kde-format
 msgctxt "@action"
 msgid "Diff tree…"
 msgstr "Rozdíly stromu…"
 
-#: src/gui/appwindow.cpp:297
+#: src/gui/appwindow.cpp:314
 #, kde-format
 msgctxt "@action"
 msgid "Change logs…"
 msgstr "Záznamy změn…"
 
-#: src/gui/appwindow.cpp:359
+#: src/gui/appwindow.cpp:376
 #, kde-format
 msgid "Clear"
 msgstr "Vymazat"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Unable to create path: %1"
 msgstr "Nelze vytvořit cestu: %1"
 
-#: src/gui/appwindow.cpp:381 src/gui/commandargsparser.cpp:215
+#: src/gui/appwindow.cpp:398 src/gui/commandargsparser.cpp:217
 #, kde-format
 msgid "Init repo"
 msgstr "Inicializace repozitáře"
 
-#: src/gui/appwindow.cpp:394
+#: src/gui/appwindow.cpp:411
 #, kde-format
 msgid "Open repository"
 msgstr "Otevřít repozitář"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Cannot switch branch while merging"
 msgstr "Při slučování nelze přepnout na jinou větev"
 
-#: src/gui/appwindow.cpp:475 src/gui/commandargsparser.cpp:468
+#: src/gui/appwindow.cpp:492 src/gui/commandargsparser.cpp:470
 #, kde-format
 msgid "Switch branch"
 msgstr "Přepnout větev"
@@ -416,38 +416,38 @@ msgstr "Opraveno API prohlížeče souborů"
 msgid "Change logs"
 msgstr "Změněné záznamy"
 
-#: src/gui/commandargsparser.cpp:79
+#: src/gui/commandargsparser.cpp:81
 #, kde-format
 msgid "The path is not git repo: %1"
 msgstr "Cesta není repozitářem Git: %1"
 
-#: src/gui/commandargsparser.cpp:220
+#: src/gui/commandargsparser.cpp:222
 #, kde-format
 msgid "The repo inited successfully"
 msgstr "Repo bylo úspěšně vytvořeno"
 
-#: src/gui/commandargsparser.cpp:394
+#: src/gui/commandargsparser.cpp:396
 #, kde-format
 msgid "Cannot find the file"
 msgstr "Soubor nelze najít"
 
-#: src/gui/commandargsparser.cpp:541
+#: src/gui/commandargsparser.cpp:543
 #, kde-format
 msgid "File(s) added to git successfully"
 msgstr "Soubory byly úspěšně přidány do Gitu"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgid "Would you like to leave file(s) on disk?"
 msgstr "Chcete ponechat soubor(y) na disku?"
 
-#: src/gui/commandargsparser.cpp:552
+#: src/gui/commandargsparser.cpp:554
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove from index"
 msgstr "Odstranit z indexu"
 
-#: src/gui/commandargsparser.cpp:554
+#: src/gui/commandargsparser.cpp:556
 #, kde-format
 msgid "File(s) removed from git successfully"
 msgstr "Soubory byly úspěšně odstraněny z gitu"
@@ -1105,22 +1105,22 @@ msgstr ""
 "Před přepnutím na jinou větev prosím své změny uložte do revize nebo je "
 "odložte do úschovny."
 
-#: src/libkommit/entities/remote.cpp:164
+#: src/libkommit/entities/remote.cpp:169
 #, kde-format
 msgid "Unknown"
 msgstr "Neznámý"
 
-#: src/libkommit/entities/remote.cpp:166
+#: src/libkommit/entities/remote.cpp:171
 #, kde-format
 msgid "Up to date"
 msgstr "Aktuální"
 
-#: src/libkommit/entities/remote.cpp:168
+#: src/libkommit/entities/remote.cpp:173
 #, kde-format
 msgid "Fast forwardable"
 msgstr "Lze přejít rychle vpřed"
 
-#: src/libkommit/entities/remote.cpp:170
+#: src/libkommit/entities/remote.cpp:175
 #, kde-format
 msgid "Local out of date"
 msgstr "Místní neaktuální"
@@ -1929,7 +1929,7 @@ msgstr "Přihlašovací údaje:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:35
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:109
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:134
 #, kde-format
 msgid "Username:"
 msgstr "Uživatelské jméno:"
@@ -2625,35 +2625,35 @@ msgstr ""
 "\" text-decoration: underline; color:#007af4;\">Další informace...</span></"
 "a></p></body></html>"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:66
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:87
 #, kde-format
 msgid "View"
 msgstr "Pohled"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:147
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished"
 msgstr "Proces dokončen"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:154
-#, kde-format
-msgid "The git process crashed"
-msgstr "Proces git se zhroutil"
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:156
-#, kde-format
-msgid "git refused, and said nothing about why"
-msgstr "git to odmítl a nijak nevysvětlil, proč"
-
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:157
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:169
 #, kde-format
 msgid "Process finished with error"
 msgstr "Proces byl ukončen s chybou"
 
-#: src/libkommitwidgets/dialogs/runnerdialog.cpp:160
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:170
 #, kde-format
 msgid "%1: (Elapsed time: %2)"
 msgstr "%1: (Uplynulý čas: %2)"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:178
+#, kde-format
+msgid "The git process crashed"
+msgstr "Proces git se zhroutil"
+
+#: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
+#, kde-format
+msgid "git exited with code %1 and gave no reason"
+msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14
@@ -3287,3 +3287,6 @@ msgstr "Konflikty: <span style='font-weight:bold; color:red;'>%1</span>"
 #, kde-format
 msgid "<span style='color:green;'>All conflicts resolved</span>"
 msgstr "<span style='color:green;'>Všechny konflikty byly vyřešeny</span>"
+
+#~ msgid "git refused, and said nothing about why"
+#~ msgstr "git to odmítl a nijak nevysvětlil, proč"
