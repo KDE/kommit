@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the gitklient package.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2022-2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gitklient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:11+0000\n"
-"PO-Revision-Date: 2026-10-29 18:39+0200\n"
+"PO-Revision-Date: 2026-11-27 17:23+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -907,6 +907,14 @@ msgid ""
 "ltpathspecgt82308203\"><span style=\" text-decoration: underline; color:"
 "#2980b9;\">More information...</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Tallenna paikalliset muutokset uuteen jemmatietueeseen "
+"ja vieritä ne takaisin HEADiin (työpuussa ja indeksissä). Osa on valinnainen "
+"ja antaa jemmatun tilan ohessa kuvauksen.</p><p><br/></p><p><a href="
+"\"https://git-scm.com/docs/git-stash#Documentation/git-stash.txt-push-p--"
+"patch-k--no-keep-index-u--include-untracked-a--all-q--quiet-m--"
+"messageltmessagegt--pathspec-from-fileltfilegt--pathspec-file-nul--"
+"ltpathspecgt82308203\"><span style=\" text-decoration: underline; color:"
+"#2980b9;\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (PushButton, pushButtonCreateNew)
 #: src/gui/pages/stasheswidget.ui:52
@@ -930,6 +938,10 @@ msgid ""
 "txt-apply--index-q--quietltstashgt\"><span style=\" text-decoration: "
 "underline; color:#2980b9;\">More information...</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Käytä jemmaa nykyisen työkansion päälle</p><p><a href="
+"\"https://git-scm.com/docs/git-stash#Documentation/git-stash.txt-apply--"
+"index-q--quietltstashgt\"><span style=\" text-decoration: underline; color:"
+"#2980b9;\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (PushButton, pushButtonApply)
 #: src/gui/pages/stasheswidget.ui:69
@@ -1268,10 +1280,9 @@ msgid "Change url…"
 msgstr "Muuta verkko-osoitetta…"
 
 #: src/libkommitwidgets/actions/remotesactions.cpp:53
-#, fuzzy, kde-format
-#| msgid "Unable to create path: %1"
+#, kde-format
 msgid "Unable to create remote"
-msgstr "Polkua ei voi luoda: %1"
+msgstr "Etäkohdetta ei voida luoda"
 
 #: src/libkommitwidgets/actions/remotesactions.cpp:59
 #, kde-format
@@ -1765,6 +1776,15 @@ msgid ""
 "push#Documentation/git-push.txt--f\"><span style=\" text-decoration: "
 "underline; color:#007af4;\">More information...</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Komento kieltäytyy yleensä päivittämästä etäviitettä, "
+"joka ei ole sen korvaamiseen käytetyn paikallisen viitteen edeltäjä. Samoin "
+"--force-with-lease-valitsinta käytettäessä komento kieltäytyy päivittämästä "
+"etäviitettä, jonka nykyinen arvo ei vastaa odotettua.</p><p>Tämä lippu "
+"poistaa nämä tarkistukset käytöstä ja voi aiheuttaa, että etätietovarasto "
+"kadottaa toimituksia. Käytä varoen.</p><p><br/></p><p><a href=\"https://git-"
+"scm.com/docs/git-push#Documentation/git-push.txt--f\"><span style=\" text-"
+"decoration: underline; color:#007af4;\">Lisätietoa…</span></a></p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxForce)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:91
@@ -1790,6 +1810,11 @@ msgid ""
 "commit.txt---status\"><span style=\" text-decoration: underline; color:"
 "#2980b9;\">More information</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Sisällytä ”git status” -tuloste toimitusviestipohjaan "
+"käytettäessä muokkainta toimitusviestin valmisteluun. </p><p><a href="
+"\"https://git-scm.com/docs/git-commit#Documentation/git-commit.txt---status"
+"\"><span style=\" text-decoration: underline; color:#2980b9;\">Lisätietoa…</"
+"span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxIncludeStatus)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:110
@@ -1807,6 +1832,10 @@ msgid ""
 "decoration: underline; color:#2980b9;\">More info</span></a></p></body></"
 "html>"
 msgstr ""
+"<html><head/><body><p>Korvaa nykyisen haaran huippu luomalla uusi toimitus.</"
+"p><p><br/></p><p><a href=\"https://git-scm.com/docs/git-commit#Documentation/"
+"git-commit.txt---amend\"><span style=\" text-decoration: underline; color:"
+"#2980b9;\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxAmend)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:123
@@ -1831,6 +1860,10 @@ msgid ""
 "messageltmsggt\"><span style=\" text-decoration: underline; color:#2980b9;"
 "\">More information</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Käytä toimitusviestinä annettua tekstiä. </p><p><a "
+"href=\"https://git-scm.com/docs/git-commit#Documentation/git-commit.txt---"
+"messageltmsggt\"><span style=\" text-decoration: underline; color:#2980b9;"
+"\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/libkommitwidgets/dialogs/commitpushdialog.ui:175
@@ -1877,19 +1910,19 @@ msgstr "Toimita"
 #: src/libkommitwidgets/dialogs/credentialdialog.cpp:33
 #, kde-format
 msgid "Credential for %1"
-msgstr ""
+msgstr "%1 – tunnistustiedot"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, CredentialDialog)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:14
 #, kde-format
 msgid "Credential input"
-msgstr ""
+msgstr "Tunnistustietojen syöttäminen"
 
 #. i18n: ectx: property (text), widget (QLabel, labelCredentialsUrl)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:23
 #, kde-format
 msgid "Credentials:"
-msgstr ""
+msgstr "Tunnistustiedot:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/libkommitwidgets/dialogs/credentialdialog.ui:35
@@ -2236,6 +2269,13 @@ msgid ""
 "decoration: underline; color:#2980b9;\">More information</span></a></p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Yhdistämismekanismi (komennot ”git merge” ja ”git "
+"pull”) sallivat taustajärjestelmän yhdistämisstrategian valittavan -s-"
+"valitsimella. Joillakin strategioilla on omia valitsimiaan, jotka voi "
+"välittää -X&lt;valinta&gt;-parametrein ”git merge”- tai ”git pull”-"
+"komennolle.</p><p><a href=\"https://git-scm.com/docs/merge-strategies"
+"\"><span style=\" text-decoration: underline; color:#2980b9;\">Lisätietoa…</"
+"span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: src/libkommitwidgets/dialogs/mergedialog.ui:46
@@ -2260,6 +2300,11 @@ msgid ""
 "\"><span style=\" text-decoration: underline; color:#007af4;\">More "
 "information</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Määrittää, kuinka yhdistäminen käsitellään, kun "
+"yhdistettävä historia on jo nykyisen historian jälkeläinen.</p><p><br/></"
+"p><p><a href=\"https://git-scm.com/docs/git-merge#Documentation/git-merge."
+"txt---ff\"><span style=\" text-decoration: underline; color:#007af4;"
+"\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxFastForward)
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonDefault)
@@ -2300,6 +2345,14 @@ msgid ""
 "txt---allow-unrelated-histories\"><span style=\" text-decoration: underline; "
 "color:#007af4;\">More information</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Oletusarvoisesti ”git merge” -komento kieltäytyy "
+"yhdistämästä historioita, joilla ei ole yhteistä edeltäjää. Tällä valinnalla "
+"tarkistus ohitetaan yhdistettäessä kahden erillisinä alkaneen projektin "
+"historioita. Koska tämä on harvinainen tilanne, asetusmuuttujaa, joka "
+"asettaisi tämän oletukseksi, ei tulla lisäämään.</p><p><br/></p><p><a href="
+"\"https://git-scm.com/docs/git-merge#Documentation/git-merge.txt---allow-"
+"unrelated-histories\"><span style=\" text-decoration: underline; color:"
+"#007af4;\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxAllowUnrelatedHistories)
 #: src/libkommitwidgets/dialogs/mergedialog.ui:97
@@ -2358,6 +2411,12 @@ msgid ""
 "space-change\"><span style=\" text-decoration: underline; color:#007af4;"
 "\">More information</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Kohtelee rivejä, joiden tyhjemerkit ovat osoitettua "
+"tyyppiä, muuttamattomina kolmisuuntaisen yhdistämisen kannalta. "
+"Tyhjemerkkimuutoksia yhdistyneenä muihin muutoksiin ei sivuuteta. </p><p><br/"
+"></p><p><a href=\"https://git-scm.com/docs/git-merge#Documentation/git-merge."
+"txt-ignore-space-change\"><span style=\" text-decoration: underline; color:"
+"#007af4;\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxIgnoreSpaceChanges)
 #: src/libkommitwidgets/dialogs/mergedialog.ui:157
@@ -2419,6 +2478,12 @@ msgid ""
 "algorithmpatienceminimalhistogrammyers\"><span style=\" text-decoration: "
 "underline; color:#007af4;\">More information</span></a></p></body></html>"
 msgstr ""
+"<html><head/><body><p>Käytä yhdistettäessä eri diff-algoritmia, millä voi "
+"välttää epäonnistuneet yhdistämiset vähämerkityksisten mutta täsmäävien "
+"rivien takia (kuten eri funktioiden aaltosulkeiden).</p><p><br/></p><p><a "
+"href=\"https://git-scm.com/docs/git-merge#Documentation/git-merge.txt-diff-"
+"algorithmpatienceminimalhistogrammyers\"><span style=\" text-decoration: "
+"underline; color:#007af4;\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxNoRenames)
 #: src/libkommitwidgets/dialogs/mergedialog.ui:225
@@ -2506,20 +2571,17 @@ msgstr "Automaattinen CR/LF:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, comboBoxAutoCrlf)
 #: src/libkommitwidgets/dialogs/reposettingsdialog.ui:52
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><a href=\"#\"><span style=\" text-decoration: "
-#| "underline; color:#007af4;\">Diff base with remote </span></a></p></body></"
-#| "html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Change cr/lf or not</p><p><a href=\"https://git-scm."
 "com/docs/git-config#Documentation/git-config.txt-coreautocrlf\"><span style="
 "\" text-decoration: underline; color:#007af4;\">More information...</span></"
 "a></p></body></html>"
 msgstr ""
-"<html><head/><body><p><a href=\"#\"><span style=\" text-decoration: "
-"underline; color:#007af4;\">Näytä erot perustasta etäkohteeseen </span></a></"
-"p></body></html>"
+"<html><head/><body><p>Muutetaanko rivinvaihtomerkit vai ei</p><p><a href="
+"\"https://git-scm.com/docs/git-config#Documentation/git-config.txt-"
+"coreautocrlf\"><span style=\" text-decoration: underline; color:#007af4;"
+"\">Lisätietoa…</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/libkommitwidgets/dialogs/reposettingsdialog.ui:59
@@ -2537,6 +2599,11 @@ msgid ""
 "decoration: underline; color:#007af4;\">More information...</span></a></p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Kertoo Gitille, tuleeko työpuun tiedostojen "
+"suoritusbittiä noudattaa. </p><p><a href=\"https://git-scm.com/docs/git-"
+"config#Documentation/git-config.txt-corefileMode\"><span style=\" text-"
+"decoration: underline; color:#007af4;\">Lisätietoa…</span></a></p></body></"
+"html>"
 
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:87
 #, kde-format

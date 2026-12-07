@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: gitklient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:11+0000\n"
-"PO-Revision-Date: 2026-11-10 16:49+0100\n"
+"PO-Revision-Date: 2026-12-07 00:41+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -2653,7 +2653,7 @@ msgstr "Proces git se zhroutil"
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
 #, kde-format
 msgid "git exited with code %1 and gave no reason"
-msgstr ""
+msgstr "git skončil s kódem %1 a neudal žádný důvod"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14
