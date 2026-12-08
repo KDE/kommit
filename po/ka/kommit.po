@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: gitklient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:11+0000\n"
-"PO-Revision-Date: 2026-11-07 05:11+0100\n"
+"PO-Revision-Date: 2026-12-07 09:18+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -2654,7 +2654,7 @@ msgstr "პროცესი git ავარიულად დასრულ
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
 #, kde-format
 msgid "git exited with code %1 and gave no reason"
-msgstr ""
+msgstr "git-მა დაასრულა მუშაობა კოდით %1 და მიზეზი არ დაუსახელებია"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14
