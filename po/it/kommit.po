@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: gitklient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:11+0000\n"
-"PO-Revision-Date: 2026-11-08 07:11+0100\n"
+"PO-Revision-Date: 2026-12-07 08:48+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -1833,10 +1833,10 @@ msgid ""
 "decoration: underline; color:#2980b9;\">More info</span></a></p></body></"
 "html>"
 msgstr ""
-"<html><head/><body><p>Sostituisci la punta del ramo corrente creando anuovo "
-"commit.</p><p><br/></p><p><a href=\"https://git-scm.com/docs/git-"
+"<html><head/><body><p>Sostituisci la punta del ramo corrente creando un "
+"nuovo commit.</p><p><br/></p><p><a href=\"https://git-scm.com/docs/git-"
 "commit#Documentation/git-commit.txt---amend\"><span style=\" text-"
-"decoration: underline; color:#2980b9;\">Ulteriori informazioni</span></a></"
+"decoration: underline; color:#2980b9;\">Ulteriori informazioni</span></a> </"
 "p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxAmend)
@@ -2560,7 +2560,7 @@ msgstr "Rebase:"
 #: src/libkommitwidgets/dialogs/pulldialog.ui:146
 #, kde-format
 msgid "No commit"
-msgstr "Nessun commit."
+msgstr "Nessun commit"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RemoteInfoDialog)
 #: src/libkommitwidgets/dialogs/remoteinfodialog.ui:14
@@ -2656,7 +2656,7 @@ msgstr "Il processo git si è arrestato in modo anomalo"
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
 #, kde-format
 msgid "git exited with code %1 and gave no reason"
-msgstr ""
+msgstr "git è terminato con il codice %1 senza fornire alcuna motivazione"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14
