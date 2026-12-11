@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kommit\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:11+0000\n"
-"PO-Revision-Date: 2026-11-11 20:43+0400\n"
+"PO-Revision-Date: 2026-12-10 09:01+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -2644,7 +2644,7 @@ msgstr "تعطلت معالجة git"
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
 #, kde-format
 msgid "git exited with code %1 and gave no reason"
-msgstr ""
+msgstr "خرج غت برمز %1 ولم يذكر أي سبب"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14
