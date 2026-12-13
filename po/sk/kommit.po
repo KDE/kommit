@@ -2649,7 +2649,7 @@ msgstr "Proces git havaroval"
 #: src/libkommitwidgets/dialogs/runnerdialog.cpp:180
 #, kde-format
 msgid "git exited with code %1 and gave no reason"
-msgstr ""
+msgstr "git skončil s kódom %1 a neuviedol dôvod"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, RunnerDialog)
 #: src/libkommitwidgets/dialogs/runnerdialog.ui:14

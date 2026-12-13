@@ -3202,6 +3202,3 @@ msgstr ""
 #, kde-format
 msgid "<span style='color:green;'>All conflicts resolved</span>"
 msgstr ""
-
-#~ msgid "git refused, and said nothing about why"
-#~ msgstr "git 拒绝了，但没有说明原因"
