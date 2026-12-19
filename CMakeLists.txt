@@ -9,8 +9,6 @@ set(QT_MIN_VERSION 6.4.0)
 set(KF_MIN_VERSION 6.3.0)
 set(KDE_COMPILERSETTINGS_LEVEL "5.82")
 
-add_definitions(-DKOMMIT_VERSION="${PROJECT_VERSION}")
-
 find_package(ECM ${KF_MIN_VERSION} REQUIRED NO_MODULE)
 find_package(OpenSSL OPTIONAL_COMPONENTS Crypto SSL)
 find_package(Gpgmepp QUIET)
