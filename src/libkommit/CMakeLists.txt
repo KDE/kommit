@@ -114,8 +114,6 @@ ecm_generate_export_header(libkommit
 )
 
 set_target_properties(libkommit PROPERTIES
-    VERSION     ${KOMMIT_VERSION}
-    SOVERSION   ${KOMMIT_SOVERSION}
     EXPORT_NAME "Kommit"
 )
 
