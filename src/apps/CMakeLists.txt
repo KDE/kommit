@@ -3,6 +3,8 @@
 include_directories(${CMAKE_BINARY_DIR})
 add_executable(kommit main.cpp)
 
+target_compile_definitions(kommit PRIVATE KOMMIT_VERSION="${PROJECT_VERSION}")
+
 target_link_libraries(kommit
         libkommit
         libkommitdiff
