@@ -10,7 +10,6 @@ ecm_setup_version(1.0.0
     VERSION_HEADER       "libkommit_version.h"
     PACKAGE_VERSION_FILE "${CMAKE_CURRENT_BINARY_DIR}/${KOMMIT_CMAKECONFIG_NAME}ConfigVersion.cmake"
     COMPATIBILITY        SameMajorVersion
-    SOVERSION            1
 )
 
 target_sources(libkommit PRIVATE
