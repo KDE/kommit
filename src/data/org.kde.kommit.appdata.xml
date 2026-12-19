@@ -88,7 +88,7 @@
     <p xml:lang="zh-TW">Git GUI 用戶端</p>
   </description>
   <url type="homepage">https://invent.kde.org/sdk/kommit</url>
-  <url type="bugtracker">https://invent.kde.org/sdk/kommit/-/issues</url>
+  <url type="bugtracker">https://bugs.kde.org/enter_bug.cgi?format=guided&amp;product=kommit</url>
   <url type="donation">https://www.kde.org/community/donations/?app=kommit&amp;source=appdata</url>
   <screenshots>
     <screenshot type="default">
