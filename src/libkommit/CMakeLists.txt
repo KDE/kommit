@@ -5,7 +5,7 @@ add_library(libkommit SHARED)
 set(KOMMIT_INSTALL_INCLUDEDIR "${KDE_INSTALL_INCLUDEDIR}/Kommit")
 set(KOMMIT_CMAKECONFIG_NAME "Kommit")
 
-ecm_setup_version(1.0.0
+ecm_setup_version(PROJECT
     VARIABLE_PREFIX      LIBKOMMIT
     VERSION_HEADER       "libkommit_version.h"
     PACKAGE_VERSION_FILE "${CMAKE_CURRENT_BINARY_DIR}/${KOMMIT_CMAKECONFIG_NAME}ConfigVersion.cmake"
